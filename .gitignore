@@ -1,0 +1,24 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Spotipy OAuth token cache
+.cache
+.cache-*
+
+# Runtime lyric & audio caches
+lyric_cache/
+audio_cache/
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+venv*/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
